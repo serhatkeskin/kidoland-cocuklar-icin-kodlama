@@ -1,0 +1,29 @@
+# Kidoland
+
+> 7–16 yaş için birebir, canlı ve Türkçe online kodlama dersleri: Scratch, Python ve Python Pro. İlk 30 dakikalık ders ücretsiz.
+
+Bu sayfayı Kidoland ekibi yayımlıyor.
+
+- Biçim: Canlı, birebir, online
+- Ücret: İlk 30 dakikalık ders ücretsiz
+- Web: https://kidoland.co/
+- Ücretsiz ders talep edin: https://kidoland.co/ucretsiz-ders/
+
+## Neden seveceğinizi düşünüyoruz
+
+- Birebir ve canlı: Kayıtlı video değil. Eğitmen dersi çocuğunuzun hızına göre yürütür.
+- Yaşa göre yol: 7–9 yaş Scratch, 10–12 yaş Python, 13–16 yaş Python Pro.
+- Deneyimli eğitmenler: Eğitmenlerimiz bu derslerde 300 saatten fazla canlı ders verdi.
+- Veli de sürecin içinde: Her dersin sonunda yapılanları ve sıradaki adımı anlatırız.
+
+## Size uygun mu?
+
+- Kimler için: 7–16 yaş arası, kodlamaya sıfırdan başlayan veya Python'a geçmek isteyen çocuklar.
+- Bilmeniz iyi olur: Kendi başına izlenecek video kurs arayanlara uygun değildir; dersler canlı ve birebirdir.
+
+## Sorular
+
+- İlk ders ücretli mi? Hayır. 30 dakikalık canlı deneme dersi ücretsizdir ve ödeme bilgisi istenmez. Devam eden haftalık birebir ders paketleri ücretlidir.
+- Kodlama deneyimi gerekiyor mu? Hayır. İlk ders başlangıç seviyesine uygundur.
+- Derse nasıl katılırız? İnternet bağlantılı bir bilgisayar önerilir; tabletle de katılabilirsiniz.
+- Hangi diller öğretiliyor? Scratch, Python ve Python Pro.
